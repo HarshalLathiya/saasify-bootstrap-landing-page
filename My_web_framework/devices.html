@@ -1,280 +1,183 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Photography Devices</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
-      body {
-        font-family: "Segoe UI", sans-serif;
-        background-color: #f8f9fa;
-      }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8f9fa;
+        }
 
-      .hero-gradient {
-        background: linear-gradient(to right, #f76b6a, #ec407a, #ab47bc);
-        color: white;
-        padding: 40px 20px;
-        text-align: center;
-      }
+        .hero-gradient {
+            background: linear-gradient(to right, #f76b6a, #ec407a, #ab47bc);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
 
-      .device-section {
-        padding: 60px 20px;
-      }
+        .device-section {
+            padding: 60px 20px;
+        }
 
-      .section-title {
-        font-size: 32px;
-        font-weight: 600;
-        margin-bottom: 40px;
-      }
+        .section-title {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 40px;
+        }
 
-      .card-custom {
-        border: none;
-        border-radius: 20px;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        transition: transform 0.3s ease;
-      }
+        .card-custom {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
 
-      .card-custom:hover {
-        transform: translateY(-5px);
-      }
+        .card-custom:hover {
+            transform: translateY(-5px);
+        }
 
-      .card-body h5 {
-        font-weight: 600;
-      }
+        .card-body h5 {
+            font-weight: 600;
+        }
 
-      .card-custom img {
-        width: 100px;
-        height: 100px;
-        object-fit: cover;
-        border-radius: 10px;
-        margin: 10px auto;
-      }
+        .card-custom img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 10px auto;
+        }
 
-      .card-custom {
-        cursor: pointer;
-      }
+        .card-custom {
+            cursor: pointer;
+        }
 
-      .modal img {
-        max-width: 100%;
-        height: auto;
-      }
+        .modal img {
+            max-width: 100%;
+            height: auto;
+        }
     </style>
-  </head>
+</head>
 
-  <body>
-    <!-- Back Button -->
-    <div
-      id="backBtn"
-      style="
-        display: none;
-        position: fixed;
-        top: 20px;
-        left: 20px;
-        z-index: 9999;
-      "
-    >
-      <a
-        href="my_website.html"
-        style="
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-          padding: 12px 20px;
-          background: linear-gradient(45deg, #00bfff, #ff4c68);
-          color: white;
-          text-decoration: none;
-          border-radius: 50px;
-          font-weight: 600;
-          font-size: 16px;
-          box-shadow: 0 4px 15px rgba(0, 191, 255, 0.4);
-          transition: all 0.3s ease;
-          backdrop-filter: blur(10px);
-        "
-        onmouseover="
-          this.style.transform = 'scale(1.05)';
-          this.style.boxShadow = '0 6px 20px rgba(0,191,255,0.6)';
-        "
-        onmouseout="
-          this.style.transform = 'scale(1)';
-          this.style.boxShadow = '0 4px 15px rgba(0,191,255,0.4)';
-        "
-      >
-        ← Back to Home
-      </a>
-    </div>
+<body>
 
     <div class="hero-gradient">
-      <h1 class="display-5 fw-bold">Photography Devices</h1>
-      <p class="lead">Explore the tools I use for capturing memories</p>
+        <h1 class="display-5 fw-bold">Photography Devices</h1>
+        <p class="lead">Explore the tools I use for capturing memories</p>
     </div>
 
     <div class="container device-section">
-      <!-- DSLR Section -->
-      <h2 class="section-title text-center">DSLR Devices</h2>
-      <div class="row justify-content-center g-4">
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/200D.webp"
-              alt="Canon EOS 200D"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Canon EOS 200D</h5>
-              <p class="card-text">
-                A lightweight DSLR with Dual Pixel autofocus for clean portraits
-                and videos.
-              </p>
+        <!-- DSLR Section -->
+        <h2 class="section-title text-center">DSLR Devices</h2>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/200D.webp" alt="Canon EOS 200D" style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">Canon EOS 200D</h5>
+                        <p class="card-text">A lightweight DSLR with Dual Pixel autofocus for clean portraits and
+                            videos.</p>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/90D.jpg"
-              alt="Canon EOS 90D"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Canon EOS 90D</h5>
-              <p class="card-text">
-                A powerful APS-C DSLR for high-speed action and crystal-clear
-                image quality.
-              </p>
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/90D.jpg" alt="Canon EOS 90D" style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">Canon EOS 90D</h5>
+                        <p class="card-text">A powerful APS-C DSLR for high-speed action and crystal-clear image
+                            quality.</p>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/Mirror_Lens.webp"
-              alt="Mirror Lens"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Mirror Lens</h5>
-              <p class="card-text">
-                Used for wildlife and astrophotography with a unique circular
-                bokeh effect.
-              </p>
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/Mirror_Lens.webp" alt="Mirror Lens" style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">Mirror Lens</h5>
+                        <p class="card-text">Used for wildlife and astrophotography with a unique circular bokeh effect.
+                        </p>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
 
-      <!-- Phone Section -->
-      <h2 class="section-title text-center mt-5">Phone Devices</h2>
-      <div class="row justify-content-center g-4">
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/Nothing_3APro.png"
-              alt="Nothing 3A Pro"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Nothing 3A Pro</h5>
-              <p class="card-text">
-                Great for low light and cinematic videos with its powerful image
-                processor.
-              </p>
+        <!-- Phone Section -->
+        <h2 class="section-title text-center mt-5">Phone Devices</h2>
+        <div class="row justify-content-center g-4">
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/Nothing_3APro.png" alt="Nothing 3A Pro" style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">Nothing 3A Pro</h5>
+                        <p class="card-text">Great for low light and cinematic videos with its powerful image processor.
+                        </p>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/Redmi_note_10Pro.jpg"
-              alt="Redmi Note 10 Pro"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">Redmi Note 10 Pro</h5>
-              <p class="card-text">
-                Mid-range phone with a 108MP sensor ideal for crisp, detailed
-                photos.
-              </p>
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/Redmi_note_10Pro.jpg" alt="Redmi Note 10 Pro"
+                        style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">Redmi Note 10 Pro</h5>
+                        <p class="card-text">Mid-range phone with a 108MP sensor ideal for crisp, detailed photos.</p>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="card card-custom text-center">
-            <img
-              src="Gallery/oneplus11r.png"
-              alt="OnePlus 11R"
-              style="width: 100px; margin: 10px auto"
-            />
-            <div class="card-body">
-              <h5 class="card-title">OnePlus 11R</h5>
-              <p class="card-text">
-                Flagship performance with ultra-fast shutter speed and AI
-                enhancements.
-              </p>
+            <div class="col-md-4">
+                <div class="card card-custom text-center">
+                    <img src="Gallery/oneplus11r.png" alt="OnePlus 11R" style="width:100px; margin: 10px auto;">
+                    <div class="card-body">
+                        <h5 class="card-title">OnePlus 11R</h5>
+                        <p class="card-text">Flagship performance with ultra-fast shutter speed and AI enhancements.</p>
+                    </div>
+                </div>
             </div>
-          </div>
         </div>
-      </div>
     </div>
 
     <footer class="text-center py-4 bg-light">
-      <p class="mb-0">© 2025 Harshal Lathiya. All rights reserved.</p>
+        <p class="mb-0">© 2025 Harshal Lathiya. All rights reserved.</p>
     </footer>
 
     <!-- Modal -->
-    <div
-      class="modal fade"
-      id="imageModal"
-      tabindex="-1"
-      aria-labelledby="imageModalLabel"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h5 class="modal-title" id="imageModalLabel">Device Image</h5>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="modal"
-              aria-label="Close"
-            ></button>
-          </div>
-          <div class="modal-body text-center">
-            <img id="modalImage" src="" alt="Device Image" />
-          </div>
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="imageModalLabel">Device Image</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" alt="Device Image">
+                </div>
+            </div>
         </div>
-      </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const cards = document.querySelectorAll(".card-custom");
-        const modal = new bootstrap.Modal(
-          document.getElementById("imageModal"),
-        );
-        const modalImage = document.getElementById("modalImage");
+        document.addEventListener('DOMContentLoaded', function () {
+            const cards = document.querySelectorAll('.card-custom');
+            const modal = new bootstrap.Modal(document.getElementById('imageModal'));
+            const modalImage = document.getElementById('modalImage');
 
-        cards.forEach((card) => {
-          card.addEventListener("click", function () {
-            const img = this.querySelector("img");
-            modalImage.src = img.src;
-            modalImage.alt = img.alt;
-            modal.show();
-          });
+            cards.forEach(card => {
+                card.addEventListener('click', function () {
+                    const img = this.querySelector('img');
+                    modalImage.src = img.src;
+                    modalImage.alt = img.alt;
+                    modal.show();
+                });
+            });
         });
-      });
     </script>
 
-    <!-- Back Button Logic -->
-    <script>
-      if (window.location.pathname !== "/my_website.html") {
-        document.getElementById("backBtn").style.display = "block";
-      }
-    </script>
-  </body>
+</body>
+
 </html>
