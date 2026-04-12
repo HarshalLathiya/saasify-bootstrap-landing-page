@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, shrink-to-fit=no"
+    />
+    <title>SaaSify | Modern SaaS Platform – Enhanced</title>
+    <!-- Bootstrap 5 CSS + Icons CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- minimal custom CSS: only for smooth scroll & navbar offset (no heavy styling) -->
+    <style>
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 70px; /* prevents navbar overlap on anchor jumps */
+      }
+      /* optional: smooth hover transition for cards (pure enhancement, no layout impact) */
+      .card.hover-lift {
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+      .card.hover-lift:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08) !important;
+      }
+      .carousel-control-prev-icon,
+      .carousel-control-next-icon {
+        background-color: rgba(0, 0, 0, 0.3);
+        border-radius: 50%;
+        padding: 1rem;
+      }
+    </style>
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbarMain"
+    data-bs-root-margin="0px 0px -40%"
+    data-bs-smooth-scroll="true"
+    class="position-relative"
+  >
+    <!-- ==================== STICKY NAVBAR (ENHANCED) ==================== -->
+    <nav
+      id="navbarMain"
+      class="navbar navbar-expand-lg sticky-top bg-white shadow-sm py-2"
+    >
+      <div class="container">
+        <!-- Brand / Logo -->
+        <a class="navbar-brand fw-bold fs-3 text-dark" href="#home">SaaSify</a>
+        <!-- Toggle button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Nav links with active state (scrollspy will auto-manage active) -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-primary rounded-pill px-4" href="#pricing"
+                >Get Started</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- ==================== HERO SECTION (UPGRADED: TRUST INDICATOR + BADGE) ==================== -->
+      <section id="home" class="py-5">
+        <div class="container py-4">
+          <div class="row align-items-center g-5">
+            <!-- Left content -->
+            <div class="col-lg-6">
+              <!-- Trust badge / social proof -->
+              <div
+                class="d-inline-flex bg-light rounded-pill px-3 py-1 mb-3 align-items-center gap-2"
+              >
+                <i class="bi bi-stars text-warning"></i>
+                <span class="small fw-semibold"
+                  >Trusted by 1,500+ companies</span
+                >
+              </div>
+              <h1 class="display-4 fw-bold mb-3">
+                Scale your business<br />with
+                <span class="text-primary">SaaSify</span>
+              </h1>
+              <p class="lead text-secondary mb-4">
+                All-in-one platform to automate workflows, gain insights, and
+                accelerate growth. Trusted by modern startups worldwide.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a
+                  href="#pricing"
+                  class="btn btn-primary btn-lg rounded-pill px-5"
+                  >Start free trial</a
+                >
+                <a
+                  href="#features"
+                  class="btn btn-outline-secondary btn-lg rounded-pill px-5"
+                  >Learn more</a
+                >
+              </div>
+              <!-- Trust indicator: rating + user count -->
+              <div class="mt-4 d-flex align-items-center gap-4 flex-wrap">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-star-fill text-warning"></i
+                  ><i class="bi bi-star-fill text-warning"></i
+                  ><i class="bi bi-star-fill text-warning"></i
+                  ><i class="bi bi-star-fill text-warning"></i
+                  ><i class="bi bi-star-half text-warning"></i
+                  ><span class="fw-semibold ms-1">4.9/5</span
+                  ><span class="text-secondary ms-1">(1,250 reviews)</span>
+                </div>
+                <div>
+                  <i class="bi bi-people-fill text-primary me-1"></i
+                  ><span class="fw-semibold">14-day free trial</span
+                  ><span class="text-secondary"> · No credit card</span>
+                </div>
+              </div>
+            </div>
+            <!-- Right column: illustration -->
+            <div class="col-lg-6 text-center">
+              <img
+                src="https://placehold.co/600x400/2c3e50/ffffff?text=SaaS+Dashboard+Preview"
+                alt="SaaS illustration"
+                class="img-fluid rounded-4 shadow-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== NEW: TRUSTED BY / PARTNER LOGOS SECTION ==================== -->
+      <section class="py-4 border-top border-bottom bg-white">
+        <div class="container">
+          <p
+            class="text-center text-secondary text-uppercase small fw-semibold mb-3"
+          >
+            Trusted by innovative teams worldwide
+          </p>
+          <div
+            class="row row-cols-2 row-cols-sm-3 row-cols-md-5 g-4 align-items-center justify-content-center"
+          >
+            <div class="col text-center">
+              <div class="bg-light rounded-3 p-3">
+                <i class="bi bi-stack fs-2 text-secondary"></i>
+                <p class="mb-0 small fw-semibold">StackFlow</p>
+              </div>
+            </div>
+            <div class="col text-center">
+              <div class="bg-light rounded-3 p-3">
+                <i class="bi bi-cloud-sun fs-2 text-secondary"></i>
+                <p class="mb-0 small fw-semibold">Cloudly</p>
+              </div>
+            </div>
+            <div class="col text-center">
+              <div class="bg-light rounded-3 p-3">
+                <i class="bi bi-gem fs-2 text-secondary"></i>
+                <p class="mb-0 small fw-semibold">GemLabs</p>
+              </div>
+            </div>
+            <div class="col text-center">
+              <div class="bg-light rounded-3 p-3">
+                <i class="bi bi-brightness-alt-high fs-2 text-secondary"></i>
+                <p class="mb-0 small fw-semibold">NexaCore</p>
+              </div>
+            </div>
+            <div class="col text-center">
+              <div class="bg-light rounded-3 p-3">
+                <i class="bi bi-cup-hot fs-2 text-secondary"></i>
+                <p class="mb-0 small fw-semibold">BrewSoft</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURES SECTION (EXPANDED: 6 CARDS) ==================== -->
+      <section id="features" class="py-5 bg-light">
+        <div class="container py-4">
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-2"
+              >Core Features</span
+            >
+            <h2 class="display-5 fw-bold">Everything you need to succeed</h2>
+            <p class="lead text-secondary mx-auto" style="max-width: 700px">
+              Powerful tools designed to streamline your operations and boost
+              productivity.
+            </p>
+          </div>
+          <div class="row g-4">
+            <!-- Feature 1 -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-graph-up fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">Advanced Analytics</h4>
+                <p class="text-secondary">
+                  Real-time dashboards and custom reports to track KPIs and make
+                  data-driven decisions.
+                </p>
+              </div>
+            </div>
+            <!-- Feature 2 -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-shield-check fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">Enterprise Security</h4>
+                <p class="text-secondary">
+                  Bank-grade encryption, SSO, and compliance tools to keep your
+                  data safe 24/7.
+                </p>
+              </div>
+            </div>
+            <!-- Feature 3 -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-cloud-upload fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">Seamless Integration</h4>
+                <p class="text-secondary">
+                  Connect with 100+ tools like Slack, Zapier, and Salesforce out
+                  of the box.
+                </p>
+              </div>
+            </div>
+            <!-- Feature 4 (new) -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-people fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">Team Collaboration</h4>
+                <p class="text-secondary">
+                  Real-time collaboration, shared dashboards, and role-based
+                  access for seamless teamwork.
+                </p>
+              </div>
+            </div>
+            <!-- Feature 5 (new) -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-magic fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">AI-Powered Insights</h4>
+                <p class="text-secondary">
+                  Smart recommendations, anomaly detection, and predictive
+                  analytics to stay ahead.
+                </p>
+              </div>
+            </div>
+            <!-- Feature 6 (new) -->
+            <div class="col-md-4">
+              <div
+                class="card border-0 shadow-sm h-100 text-center p-4 hover-lift"
+              >
+                <div class="mb-3">
+                  <i class="bi bi-clock-history fs-1 text-primary"></i>
+                </div>
+                <h4 class="fw-bold">24/7 Uptime SLA</h4>
+                <p class="text-secondary">
+                  99.99% uptime guarantee with multi-region redundancy and
+                  proactive monitoring.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PRICING SECTION (TOGGLE UI + HIGHLIGHT) ==================== -->
+      <section id="pricing" class="py-5">
+        <div class="container py-4">
+          <div class="text-center mb-4">
+            <h2 class="display-5 fw-bold">Simple, transparent pricing</h2>
+            <p class="lead text-secondary">
+              Choose the plan that fits your team. Upgrade or downgrade anytime.
+            </p>
+            <!-- Monthly / Yearly toggle (UI only, no logic) -->
+            <div
+              class="d-inline-flex bg-light p-1 rounded-pill mt-3"
+              role="group"
+            >
+              <button
+                type="button"
+                class="btn btn-sm btn-primary rounded-pill px-4 active"
+              >
+                Monthly
+              </button>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-secondary rounded-pill px-4"
+              >
+                Yearly
+                <span class="badge bg-success bg-opacity-25 text-success ms-1"
+                  >Save 20%</span
+                >
+              </button>
+            </div>
+            <p class="small text-muted mt-2">
+              *Toggle for visual reference (prices shown monthly)
+            </p>
+          </div>
+          <div class="row g-4 align-items-stretch">
+            <!-- Basic Plan -->
+            <div class="col-md-4">
+              <div class="card h-100 border-0 shadow rounded-4">
+                <div class="card-body p-4 d-flex flex-column">
+                  <h3 class="fw-bold">Basic</h3>
+                  <p class="text-secondary">
+                    For small teams just getting started
+                  </p>
+                  <div class="my-3">
+                    <span class="display-4 fw-bold">$19</span
+                    ><span class="text-secondary"> / month</span>
+                  </div>
+                  <ul class="list-group list-group-flush mb-4 bg-transparent">
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Up to 5 users
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> 10 projects
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Basic
+                      analytics
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-x-lg text-secondary"></i> Priority support
+                    </li>
+                  </ul>
+                  <div class="mt-auto">
+                    <a
+                      href="#"
+                      class="btn btn-outline-primary w-100 rounded-pill"
+                      >Get Basic</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Pro Plan (highlighted) -->
+            <div class="col-md-4">
+              <div
+                class="card h-100 border border-primary shadow rounded-4 bg-white"
+              >
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <h3 class="fw-bold text-primary">Pro</h3>
+                    <span class="badge bg-primary rounded-pill px-3 py-2"
+                      >Most popular</span
+                    >
+                  </div>
+                  <p class="text-secondary">
+                    Best for growing teams & startups
+                  </p>
+                  <div class="my-3">
+                    <span class="display-4 fw-bold">$49</span
+                    ><span class="text-secondary"> / month</span>
+                  </div>
+                  <ul class="list-group list-group-flush mb-4 bg-transparent">
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Up to 20 users
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Unlimited
+                      projects
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Advanced
+                      analytics & reports
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Priority email
+                      support
+                    </li>
+                  </ul>
+                  <div class="mt-auto">
+                    <a href="#" class="btn btn-primary w-100 rounded-pill"
+                      >Start Pro trial</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Premium Plan -->
+            <div class="col-md-4">
+              <div class="card h-100 border-0 shadow rounded-4">
+                <div class="card-body p-4 d-flex flex-column">
+                  <h3 class="fw-bold">Premium</h3>
+                  <p class="text-secondary">
+                    For large organizations & enterprises
+                  </p>
+                  <div class="my-3">
+                    <span class="display-4 fw-bold">$99</span
+                    ><span class="text-secondary"> / month</span>
+                  </div>
+                  <ul class="list-group list-group-flush mb-4 bg-transparent">
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Unlimited
+                      users
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Unlimited
+                      everything
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> Custom
+                      analytics + API
+                    </li>
+                    <li
+                      class="list-group-item bg-transparent px-0 d-flex gap-2"
+                    >
+                      <i class="bi bi-check-lg text-primary"></i> 24/7 dedicated
+                      support
+                    </li>
+                  </ul>
+                  <div class="mt-auto">
+                    <a
+                      href="#"
+                      class="btn btn-outline-primary w-100 rounded-pill"
+                      >Contact sales</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS SECTION (BOOTSTRAP CAROUSEL) ==================== -->
+      <section class="py-5 bg-light">
+        <div class="container py-4">
+          <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Trusted by 1,500+ teams</h2>
+            <p class="lead text-secondary">
+              See what our customers are saying about SaaSify.
+            </p>
+          </div>
+          <div
+            id="testimonialCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <!-- Testimonial 1 -->
+              <div class="carousel-item active">
+                <div class="d-flex justify-content-center">
+                  <div
+                    class="card border-0 shadow-sm mx-auto"
+                    style="max-width: 700px"
+                  >
+                    <div class="card-body p-5 text-center">
+                      <i
+                        class="bi bi-chat-quote-fill fs-1 text-primary opacity-50 mb-3"
+                      ></i>
+                      <p class="fs-5 text-secondary">
+                        “SaaSify completely transformed our workflow. The
+                        analytics module alone saved us 20+ hours weekly. Highly
+                        recommended!”
+                      </p>
+                      <div
+                        class="d-flex align-items-center justify-content-center gap-3 mt-4"
+                      >
+                        <img
+                          src="https://placehold.co/64x64/e9ecef/2c3e50?text=JD"
+                          class="rounded-circle"
+                          width="56"
+                          height="56"
+                          alt="user"
+                        />
+                        <div>
+                          <h5 class="fw-bold mb-0">Jessica Mendez</h5>
+                          <small class="text-secondary">CTO, NexaWave</small>
+                        </div>
+                      </div>
+                      <div class="mt-3">
+                        <i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial 2 -->
+              <div class="carousel-item">
+                <div class="d-flex justify-content-center">
+                  <div
+                    class="card border-0 shadow-sm mx-auto"
+                    style="max-width: 700px"
+                  >
+                    <div class="card-body p-5 text-center">
+                      <i
+                        class="bi bi-chat-quote-fill fs-1 text-primary opacity-50 mb-3"
+                      ></i>
+                      <p class="fs-5 text-secondary">
+                        “Integration was seamless and their support team is
+                        outstanding. The pricing is fair and feature set is
+                        robust.”
+                      </p>
+                      <div
+                        class="d-flex align-items-center justify-content-center gap-3 mt-4"
+                      >
+                        <img
+                          src="https://placehold.co/64x64/e9ecef/2c3e50?text=DC"
+                          class="rounded-circle"
+                          width="56"
+                          height="56"
+                          alt="user"
+                        />
+                        <div>
+                          <h5 class="fw-bold mb-0">David Chen</h5>
+                          <small class="text-secondary"
+                            >Product Lead, Aether</small
+                          >
+                        </div>
+                      </div>
+                      <div class="mt-3">
+                        <i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-half text-warning"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial 3 -->
+              <div class="carousel-item">
+                <div class="d-flex justify-content-center">
+                  <div
+                    class="card border-0 shadow-sm mx-auto"
+                    style="max-width: 700px"
+                  >
+                    <div class="card-body p-5 text-center">
+                      <i
+                        class="bi bi-chat-quote-fill fs-1 text-primary opacity-50 mb-3"
+                      ></i>
+                      <p class="fs-5 text-secondary">
+                        “The Pro plan gives us everything we need to scale.
+                        Regular updates and intuitive UI — a game changer.”
+                      </p>
+                      <div
+                        class="d-flex align-items-center justify-content-center gap-3 mt-4"
+                      >
+                        <img
+                          src="https://placehold.co/64x64/e9ecef/2c3e50?text=LR"
+                          class="rounded-circle"
+                          width="56"
+                          height="56"
+                          alt="user"
+                        />
+                        <div>
+                          <h5 class="fw-bold mb-0">Laura Reeves</h5>
+                          <small class="text-secondary">Founder, Elevate</small>
+                        </div>
+                      </div>
+                      <div class="mt-3">
+                        <i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i
+                        ><i class="bi bi-star-fill text-warning"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FAQ SECTION (ACCORDION + ICONS + SPACING) ==================== -->
+      <section id="faq" class="py-5">
+        <div class="container py-4">
+          <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold">Frequently asked questions</h2>
+            <p class="lead text-secondary">
+              Everything you need to know about SaaSify.
+            </p>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="accordion" id="faqAccordion">
+                <!-- FAQ 1 -->
+                <div
+                  class="accordion-item border-0 shadow-sm mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header" id="headingOne">
+                    <button
+                      class="accordion-button rounded-4 bg-white fw-semibold"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne"
+                      aria-expanded="true"
+                      aria-controls="collapseOne"
+                    >
+                      <i
+                        class="bi bi-question-circle-fill text-primary me-3"
+                      ></i>
+                      How does the 14-day free trial work?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseOne"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-secondary">
+                      Sign up for any paid plan, and you’ll get full access to
+                      all features for 14 days. No credit card required. After
+                      the trial, you can choose a subscription or cancel
+                      anytime.
+                    </div>
+                  </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div
+                  class="accordion-item border-0 shadow-sm mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header" id="headingTwo">
+                    <button
+                      class="accordion-button collapsed rounded-4 bg-white fw-semibold"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseTwo"
+                    >
+                      <i class="bi bi-arrow-repeat text-primary me-3"></i> Can I
+                      change plans later?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseTwo"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-secondary">
+                      Absolutely. Upgrade, downgrade, or cancel your plan at any
+                      time from your account dashboard. Changes are prorated
+                      automatically.
+                    </div>
+                  </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div
+                  class="accordion-item border-0 shadow-sm mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header" id="headingThree">
+                    <button
+                      class="accordion-button collapsed rounded-4 bg-white fw-semibold"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree"
+                      aria-expanded="false"
+                      aria-controls="collapseThree"
+                    >
+                      <i class="bi bi-shield-lock-fill text-primary me-3"></i>
+                      Is my data secure?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseThree"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-secondary">
+                      Yes. SaaSify uses 256-bit encryption, SOC2 compliance, and
+                      regular third-party audits. Your data is protected with
+                      enterprise-grade security.
+                    </div>
+                  </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div
+                  class="accordion-item border-0 shadow-sm mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header" id="headingFour">
+                    <button
+                      class="accordion-button collapsed rounded-4 bg-white fw-semibold"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFour"
+                      aria-expanded="false"
+                      aria-controls="collapseFour"
+                    >
+                      <i class="bi bi-plug-fill text-primary me-3"></i> What
+                      integrations do you support?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFour"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-secondary">
+                      We offer native integrations with Slack, Zapier, HubSpot,
+                      Salesforce, and many more. Custom API available for
+                      enterprise plans.
+                    </div>
+                  </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div
+                  class="accordion-item border-0 shadow-sm rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header" id="headingFive">
+                    <button
+                      class="accordion-button collapsed rounded-4 bg-white fw-semibold"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFive"
+                      aria-expanded="false"
+                      aria-controls="collapseFive"
+                    >
+                      <i class="bi bi-headset text-primary me-3"></i> Do you
+                      offer customer support?
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFive"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-secondary">
+                      Yes, all plans include email support. Pro and Premium
+                      plans get priority support and 24/7 live chat. We’re here
+                      to help!
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CALL-TO-ACTION SECTION ==================== -->
+      <section class="bg-primary text-white py-5">
+        <div class="container py-5 text-center">
+          <h2 class="display-5 fw-bold mb-3">
+            Ready to accelerate your growth?
+          </h2>
+          <p class="lead mb-4 opacity-90">
+            Join thousands of businesses that trust SaaSify to power their daily
+            operations.
+          </p>
+          <a
+            href="#pricing"
+            class="btn btn-light btn-lg rounded-pill px-5 fw-semibold text-primary"
+            >Get started now</a
+          >
+          <p class="mt-3 small opacity-75">
+            No credit card required · Cancel anytime
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer id="contact" class="bg-dark text-white-50 pt-5 pb-3">
+        <div class="container">
+          <div class="row gy-4 pb-4">
+            <div class="col-md-4">
+              <h5 class="text-white fw-semibold mb-3">SaaSify</h5>
+              <p class="small">
+                Modern SaaS platform that helps teams automate workflows, gain
+                real-time insights, and scale faster.
+              </p>
+              <div class="d-flex gap-3">
+                <a href="#" class="text-white-50"
+                  ><i class="bi bi-twitter fs-5"></i
+                ></a>
+                <a href="#" class="text-white-50"
+                  ><i class="bi bi-linkedin fs-5"></i
+                ></a>
+                <a href="#" class="text-white-50"
+                  ><i class="bi bi-github fs-5"></i
+                ></a>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <h5 class="text-white fw-semibold mb-3">Quick Links</h5>
+              <ul class="list-unstyled small">
+                <li class="mb-2">
+                  <a href="#features" class="text-white-50 text-decoration-none"
+                    >Features</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a href="#pricing" class="text-white-50 text-decoration-none"
+                    >Pricing</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a href="#faq" class="text-white-50 text-decoration-none"
+                    >FAQ</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-white-50 text-decoration-none"
+                    >Blog</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h5 class="text-white fw-semibold mb-3">Contact Us</h5>
+              <ul class="list-unstyled small">
+                <li class="mb-2 d-flex gap-2">
+                  <i class="bi bi-envelope-fill text-white-50"></i>
+                  hello@saasify.com
+                </li>
+                <li class="mb-2 d-flex gap-2">
+                  <i class="bi bi-telephone-fill text-white-50"></i> +1 (555)
+                  678-1234
+                </li>
+                <li class="mb-2 d-flex gap-2">
+                  <i class="bi bi-geo-alt-fill text-white-50"></i> 123 SaaS
+                  Avenue, San Francisco, CA
+                </li>
+              </ul>
+            </div>
+          </div>
+          <hr class="opacity-25" />
+          <div class="row">
+            <div class="col text-center small pt-2">
+              © 2025 SaaSify. All rights reserved. Built with Bootstrap 5.
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Bootstrap JS Bundle (for navbar toggle, carousel, accordion, scrollspy) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- small script to ensure scrollspy refresh (optional) -->
+    <script>
+      // Activate scrollspy manually if needed, but Bootstrap handles automatically with data attributes.
+      // Ensure active link highlighting works smoothly.
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", function (e) {
+          const targetId = this.getAttribute("href");
+          if (targetId && targetId !== "#") {
+            e.preventDefault();
+            const targetEl = document.querySelector(targetId);
+            if (targetEl) {
+              targetEl.scrollIntoView({ behavior: "smooth" });
+              // update URL hash without jumping
+              history.pushState(null, null, targetId);
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
