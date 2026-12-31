@@ -118,4 +118,10 @@ If you like this project:
 - Share with others
 
 ---
-🚀 Live: https://harshallathiya.github.io/saasify-bootstrap-landing-page/
+## 📸 Live Preview
+
+<p align="center">
+  <a href=" https://harshallathiya.github.io/saasify-bootstrap-landing-page/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Website-brightgreen?style=for-the-badge&logo=github" alt="Live Demo"/>
+  </a>
+</p>
